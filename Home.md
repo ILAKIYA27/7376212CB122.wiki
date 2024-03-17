@@ -30,5 +30,8 @@ Welcome to the 7376212CB122 wiki!
 9.I have wrote my first code
 <img width="703" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/18b77c46-2aba-4a94-8826-66ffa5f28418">
 
+10.I have imported module and created main.go file and get the output in postman
+<img width="673" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/20c756f7-74ca-4082-89f8-b2f77edfd43e">
+
 
 
