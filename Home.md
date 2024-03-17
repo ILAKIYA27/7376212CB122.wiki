@@ -60,4 +60,9 @@ Welcome to the 7376212CB122 wiki!
 16.Login to the Dockerfile
 <img width="569" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/e32c399f-3c11-490e-92ad-4d73a847418b">
 
+17.Then tagged the images and pushed into dockerfile
+<img width="692" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/6bb59e8d-6b46-4ad4-88a0-6fa6b6645183">
+<img width="766" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/5495e514-7efa-44f7-b4d0-7bfeb748d65e">
+<img width="758" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/7fde875f-17b4-4e7c-98ec-fb4628630d57">
+
 
