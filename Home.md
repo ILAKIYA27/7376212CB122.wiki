@@ -67,4 +67,6 @@ Welcome to the 7376212CB122 wiki!
 <img width="766" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/5495e514-7efa-44f7-b4d0-7bfeb748d65e">
 <img width="758" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/7fde875f-17b4-4e7c-98ec-fb4628630d57">
 
+19.Pushing the code in github
+<img width="764" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/aae909aa-1427-4066-b689-f849eb378545">
 
