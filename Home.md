@@ -19,5 +19,8 @@ Welcome to the 7376212CB122 wiki!
 <img width="929" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/504f34c8-1d30-4c7a-909b-2c6f125d5093">
 7.I have newly signup with my account
 <img width="949" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/933b4aab-8a2f-4daf-8a90-e0c8ffc41b37">
+8.I have downloaded docker desktop
+<img width="939" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/f529f052-c89c-42ee-a296-25ab0bad5041">
+
 
 
