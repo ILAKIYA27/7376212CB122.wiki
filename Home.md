@@ -51,4 +51,13 @@ Welcome to the 7376212CB122 wiki!
 <img width="571" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/b8778968-5ed2-4cad-af10-1b2b9f17ba9a">
 <img width="343" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/81c949ca-8456-415b-a82d-d108f6178f5e">
 
+15.Created Dockerfile
+<img width="914" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/489f2979-66cc-47dc-a743-d191b119eff4">
+
+16.Renaming the dockerfile as dockerfile-old and created another new dockerfile to reduce the dockerfile size into 26.3MB
+<img width="569" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/e4cae9ca-b589-4919-a4d6-b538a3c95df0">
+
+16.Login to the Dockerfile
+<img width="569" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/e32c399f-3c11-490e-92ad-4d73a847418b">
+
 
