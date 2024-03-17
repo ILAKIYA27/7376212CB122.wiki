@@ -1,5 +1,8 @@
 Welcome to the 7376212CB122 wiki!
+
 1.I have first logged into github account 
+
+
 <img width="176" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/f3bef81d-39c0-4954-9ad4-eb644eccddf3">
 
 2.I have created a repo with my roll number"7376212CB122" 
@@ -17,10 +20,15 @@ Welcome to the 7376212CB122 wiki!
 
 6.After that I have downloaded postman
 <img width="929" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/504f34c8-1d30-4c7a-909b-2c6f125d5093">
+
 7.I have newly signup with my account
 <img width="949" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/933b4aab-8a2f-4daf-8a90-e0c8ffc41b37">
+
 8.I have downloaded docker desktop
 <img width="939" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/f529f052-c89c-42ee-a296-25ab0bad5041">
+
+9.I have wrote my first code
+<img width="703" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/18b77c46-2aba-4a94-8826-66ffa5f28418">
 
 
 
