@@ -33,32 +33,30 @@ Welcome to the 7376212CB122 wiki!
 10.I have imported module and created main.go file and run the output in both postman and localhost server
 /hello
 <img width="673" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/20c756f7-74ca-4082-89f8-b2f77edfd43e">
+
 <img width="275" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/10226a3f-1cac-4b6c-915f-66f117dfece0">
-
-
-
-
 
 11./your name
 <img width="670" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/dc445a03-501c-4708-b9ff-c2ac9f4ea846">
-<img width="346" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/39290633-6125-4944-9322-dd1bd0e10378">
 
+<img width="346" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/39290633-6125-4944-9322-dd1bd0e10378">
 
 
 12./you register number
 <img width="704" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/97b361db-95e8-4316-81e0-a6382e0b34da">
-<img width="272" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/64569341-21f9-4fb2-9b68-5abb7a04448d">
 
+<img width="272" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/64569341-21f9-4fb2-9b68-5abb7a04448d">
 
 
 13./department
 <img width="512" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/82b39649-3a1e-4a15-b8db-79c7e39afdda">
-<img width="308" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/dea68190-3fdb-4551-aa4f-88df94d7305c">
 
+<img width="308" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/dea68190-3fdb-4551-aa4f-88df94d7305c">
 
 
 14./Color
 <img width="571" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/b8778968-5ed2-4cad-af10-1b2b9f17ba9a">
+
 <img width="343" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/81c949ca-8456-415b-a82d-d108f6178f5e">
 
 
