@@ -12,6 +12,7 @@ Welcome to the 7376212CB122 wiki!
 <img width="663" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/295c4862-94df-406a-bf5f-6cf808bd41e5">
 
 5.And downloaded GoLang in my windows
+
 <img width="359" alt="image" src="https://github.com/ILAKIYA27/7376212CB122/assets/163710264/03cdf557-17d5-4fed-b6e8-7268790a5372">
 
 6.After that I have downloaded postman
